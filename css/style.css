@@ -1,0 +1,72 @@
+#input-form {
+    margin: 20px 340px 0px 340px;
+    /* margin: 20px 340px; */
+}
+
+h1 {
+    color: rebeccapurple;
+    font-size: 10px;
+}
+
+#list-todo {
+    margin-top: 3px;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+#list-todo #card_item{
+    margin: 10px 4px;
+    border-radius: 8px;
+    padding: 10px;
+    width: 300px;
+    height: 180px;
+    position: relative;
+    justify-content: space-between;
+    display: flex;
+    flex-direction: column;
+}
+
+ .card-list {
+    display: flex;
+    flex-direction: column;
+    width: max-content;
+}
+
+ .card-list span{
+    font-weight: 500;
+ }
+
+ .card-list button {
+    border: none;
+    color: white;
+    font-weight: bold;
+    text-align: left;
+ }
+
+a {
+    position: absolute;
+    font-weight: bold;
+    text-decoration: none;
+    color: white;
+    bottom: 10px;
+    left: 10px
+}
+
+a:hover {
+    cursor: pointer;
+    color: red;
+}
+
+h6 {
+    position: absolute;
+    bottom: 25px;
+}
+
+p {
+    background-color: white;
+    display: inline;
+    padding: 5px 10px;
+    border-radius: 15px;
+    color: #A10035;
+    font-weight: bolder;
+}
